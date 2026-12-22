@@ -78,5 +78,5 @@ Confidence limits on the abnormality of test scores and test score differences. 
 
 Smulders, M., et al. (submitted). [Full reference upon acceptance.]
 
-Contact
+## Contact
 For questions or bug reports, please contact m.n.c.a.smulders@amsterdamumc.nl.
