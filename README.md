@@ -41,7 +41,7 @@ shiny::runGitHub("escapee-assessment-tool", "OssenkoppeLab")
 
 Or clone/download this repository and run app.R in RStudio.
 
-How to use
+## How to use
 1.	Reference sample — enter the mean, SD and sample size of the reference group
 (e.g. as reported in a publication on the variant), or paste raw values. The
   individual being assessed should not be part of the reference sample.
@@ -49,7 +49,7 @@ How to use
 the current age / age at last assessment, and check "Individual is asymptomatic".
 3.	Threshold — the escapee threshold in SDs (default: 2).
 
-Methodology
+## Methodology
 The confidence interval is derived by inverting the noncentral t distribution 
 (Crawford & Garthwaite, 2002), treating the individual's observed value as fixed 
 and accounting for sampling uncertainty in the reference mean and SD. The classification 
@@ -60,18 +60,18 @@ The framework can also be applied with an individual-level reference point inste
 population-based reference mean (e.g. comparing co-twins in monozygotic twin pairs discordant 
 for onset) — see the accompanying paper.
 
-Validation cases
+## Validation cases
 The tool can be checked against these cases from the accompanying paper:
 Case	Mean AAO	SD	n	Individual	Asymptomatic	Onset deviation score (95% CI)	Classification
 1	50.1	4.8	37	59.8	no	+2.0 (1.5–2.6)	Inconclusive
 2	65.6	8.2	273	90.4	no	+3.0 (2.7–3.4)	Escapee
 3 	Difference 3.66	3.63	25	11.3	yes	+2.1 (1.4-2.8)	Inconclusive
 
-Privacy
+## Privacy
 The tool performs all calculations in memory and does not store or transmit any entered data. 
 No personally identifiable information should be entered.
 
-References
+## References
 Crawford, J. R., & Garthwaite, P. H. (2002). Investigation of the single case in neuropsychology: 
 Confidence limits on the abnormality of test scores and test score differences. Neuropsychologia, 40(8), 1196–1208.
 
