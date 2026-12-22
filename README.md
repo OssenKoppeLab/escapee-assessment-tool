@@ -61,11 +61,12 @@ population-based reference mean (e.g. comparing co-twins in monozygotic twin pai
 for onset) — see the accompanying paper.
 
 ## Validation cases
-The tool can be checked against these cases from the accompanying paper:
-Case	Mean AAO	SD	n	Individual	Asymptomatic	Onset deviation score (95% CI)	Classification
-1	50.1	4.8	37	59.8	no	+2.0 (1.5–2.6)	Inconclusive
-2	65.6	8.2	273	90.4	no	+3.0 (2.7–3.4)	Escapee
-3 	Difference 3.66	3.63	25	11.3	yes	+2.1 (1.4-2.8)	Inconclusive
+
+| Case | Reference (mean, SD, n) | Individual AAO | Onset deviation score | 95% CI | Classification |
+|------|------------------------|----------------|-------|--------|----------------|
+| PSEN1 P264L (paper, case 1) | 50.1, 4.8, 37 | 59.8 | +2.0 | 1.5–2.6 | Meets threshold, not established |
+| APOE ε4/ε4 (paper, case 2) | 65.6, 8.2, 273 | 90.4 | +3.0 | 2.7–3.3 | Escapee |
+| MZ twin (paper, case 3) | 3.66, 3.63, 25 | 11.3 | +2.1 | 1.4–2.8 | Meets threshold, not established |
 
 ## Privacy
 The tool performs all calculations in memory and does not store or transmit any entered data. 
